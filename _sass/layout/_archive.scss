@@ -27,6 +27,32 @@
   }
 }
 
+.archive--publications {
+  > h2:first-child {
+    margin-top: 0;
+  }
+
+  > ul {
+    list-style: none;
+    padding-left: 3.2em;
+  }
+
+  > ul > li {
+    position: relative;
+    margin-bottom: 0.55em;
+  }
+
+  .publication-year {
+    position: absolute;
+    top: 0.18em;
+    right: calc(100% + 0.65em);
+    color: var(--global-text-color-light);
+    font-size: 0.8em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
 .archive__subtitle {
   margin: 1.414em 0 0;
   padding-bottom: 0.5em;
